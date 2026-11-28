@@ -1,0 +1,51 @@
+.filterGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filterTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.keywordsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px;
+  border-radius: var(--radius-md, 8px);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.keywordsContainer:hover {
+  background-color: var(--bg-hover, #f8fafc);
+  border-color: var(--border-color, #e2e8f0);
+}
+
+.keyword {
+  color: var(--brand-color, #6a0bff);
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.keyword:hover {
+  text-decoration: underline;
+}
+
+.keywordsContainer:focus-visible {
+  outline: 2px solid var(--brand-color, #6a0bff);
+  outline-offset: 2px;
+}

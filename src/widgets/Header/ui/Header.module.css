@@ -1,0 +1,104 @@
+.header {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  color: var(--text-main);
+}
+
+.headerInner {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: relative;
+}
+
+.desktopNav {
+  display: flex;
+  gap: 24px;
+}
+
+.desktopNav a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-weight: 500;
+  font-size: 15px;
+  transition: color 0.2s;
+}
+
+.desktopNav a:hover {
+  color: var(--brand-color);
+}
+
+.authButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.loginBtn {
+  background: none;
+  border: none;
+  color: var(--brand-color);
+  font-weight: 500;
+  cursor: pointer;
+  padding: 8px 16px;
+}
+
+.registerBtn {
+  background-color: var(--brand-color);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  white-space: nowrap;
+}
+
+.registerBtn:hover {
+  background-color: var(--brand-color-hover);
+}
+
+@media (max-width: 1150px) {
+  .desktopNav {
+    display: none;
+  }
+
+  .authButtons {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .headerInner {
+    padding: 12px 16px;
+  }
+
+  .headerLeft {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    z-index: 1000;
+  }
+}

@@ -1,0 +1,50 @@
+.title {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.detailedTextWrapper {
+  position: relative;
+  max-height: 400px;
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out;
+}
+
+.detailedTextWrapper.expanded {
+  max-height: none;
+}
+
+.fadeOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(to bottom, transparent, var(--bg-card, #ffffff));
+  pointer-events: none;
+}
+
+.expandBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px auto 0;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.expandBtn:hover {
+  color: var(--brand-color);
+}
+
+@media (max-width: 640px) {
+  .cardTitle {
+    font-size: 18px;
+  }
+}

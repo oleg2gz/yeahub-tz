@@ -1,0 +1,52 @@
+.accordionContent {
+  padding: 0 20px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.metaTags {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-muted);
+  border: 1px solid var(--border-color);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.tagBadge {
+  background-color: var(--brand-color);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.moreDetailsBtn {
+  align-self: flex-end;
+  background: none;
+  border: none;
+  color: var(--brand-color);
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.noMargin {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .accordionContent {
+    padding: 0 16px 16px 16px;
+  }
+}

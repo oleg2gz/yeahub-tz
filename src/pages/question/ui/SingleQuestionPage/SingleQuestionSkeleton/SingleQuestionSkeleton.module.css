@@ -1,0 +1,124 @@
+/* ===========
+   Main Layout
+   ============== */
+.main {
+  flex: 1;
+  padding: 32px 24px;
+}
+
+.contentWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.mainColumn {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sidebarColumn {
+  width: 340px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ===========
+   Cards & Content
+   ============== */
+.card {
+  background: var(--bg-card, #ffffff);
+  border-radius: var(--radius-lg, 16px);
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.heroCard {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.heroImage {
+  flex-shrink: 0;
+  border-radius: var(--radius-md, 12px) !important;
+}
+
+.heroContent {
+  flex: 1;
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebarCard {
+  background: var(--bg-card, #ffffff);
+  border-radius: var(--radius-lg, 16px);
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.pillRow {
+  display: flex;
+  gap: 8px;
+}
+
+/* ===========
+   Text Lines Spacing
+   ============== */
+.textLines {
+  display: flex;
+  flex-direction: column;
+  gap: 8px; /* Reduced from 12px to 8px for tighter lines */
+}
+
+/* ===========
+   Responsive Breakpoints
+   ============== */
+@media (max-width: 1150px) {
+  .contentWrapper {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .mainColumn {
+    width: 100%;
+    max-width: 800px;
+  }
+
+  .sidebarColumn {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding: 16px;
+  }
+
+  .card {
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .heroCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .heroImage {
+    width: 100% !important;
+    height: 200px !important;
+  }
+}

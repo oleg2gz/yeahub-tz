@@ -1,0 +1,5 @@
+.radioGroup {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 4px;
+}

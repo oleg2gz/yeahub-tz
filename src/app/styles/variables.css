@@ -1,0 +1,44 @@
+:root {
+  /* Typography */
+  --font-family: 'Manrope', sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --text-main: #1f2937;
+  --text-muted: #64748b;
+
+  /* Colors */
+  --brand-color: #6a0bff;
+  --brand-color-hover: #5a06e0;
+  --brand-color-light: #fcfaff;
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-hover: #f8fafc;
+  --border-color: #e2e8f0;
+
+  /* Code Block Colors */
+  --code-bg-dark: #1e293b;
+  --code-text-light: #e2e8f0;
+  --code-inline-bg: #f1f5f9;
+  --code-inline-text: #10b981;
+
+  /* Layout & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --gap-sm: 8px;
+  --gap-md: 12px;
+  --gap-lg: 24px;
+  --container-width: 1200px;
+  --transition-speed: 0.2s;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.1);
+  --shadow-lg:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  /* Fonts appearance */
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

@@ -1,0 +1,47 @@
+.heroCard {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.heroImage {
+  width: 120px;
+  height: 120px;
+  flex-shrink: 0;
+  background-color: #f1f5f9;
+  border-radius: var(--radius-md, 12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroContent {
+  flex: 1;
+}
+
+.heroTitle {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-main);
+}
+
+.heroSubtitle {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+@media (max-width: 640px) {
+  .heroCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .heroImage {
+    width: 100%;
+    height: 200px;
+  }
+  .heroTitle {
+    font-size: 22px;
+  }
+}
