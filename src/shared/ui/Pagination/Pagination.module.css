@@ -1,0 +1,74 @@
+.pagination {
+  display: flex;
+  align-self: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 120%;
+  white-space: nowrap;
+  color: #474747;
+}
+
+.arrowBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.arrowBtn:hover:not(:disabled) {
+  background-color: var(--brand-color-light, #fcfaff);
+  transform: scale(1.1);
+}
+
+.arrowBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.arrowBtn:active:not(:disabled) .arrowIcon {
+  transform: scale(0.9);
+}
+
+.arrowIcon {
+  color: var(--brand-color);
+  transition:
+    color 0.2s ease,
+    transform 0.1s ease;
+}
+
+.pageBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #474747;
+  background-color: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  min-width: 32px; /* Prevents layout shift when numbers change */
+  height: 32px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.pageBtn:hover:not(.currentPageBtn) {
+  border: 1px solid var(--brand-color);
+  color: var(--brand-color);
+  background-color: var(--brand-color-light, #fcfaff);
+}
+
+.currentPageBtn {
+  background: var(--brand-color);
+  color: #fff;
+  border-color: var(--brand-color);
+}

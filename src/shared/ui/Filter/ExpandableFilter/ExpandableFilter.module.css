@@ -1,0 +1,87 @@
+.filterSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  /* Variables local to this component for the math */
+  --pill-height: 40px;
+  --gap-sm: 8px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.link {
+  background: none;
+  border: none;
+  padding: 0;
+  font-family: inherit;
+  color: var(--brand-color);
+  font-size: 14px;
+  font-weight: 500;
+  align-self: flex-start;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.pillContainer {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+  transition: max-height 0.25s ease-in-out;
+  padding: 4px;
+  margin: -4px;
+}
+
+.pillContainer-spec {
+  --visible-rows: 5;
+  max-height: calc(
+    var(--visible-rows) * var(--pill-height) + (var(--visible-rows) - 1) *
+      var(--gap-sm) + 8px
+  );
+}
+
+.pillContainer-skill {
+  --visible-rows: 2;
+  max-height: calc(
+    var(--visible-rows) * var(--pill-height) + (var(--visible-rows) - 1) *
+      var(--gap-sm) + 8px
+  );
+}
+
+.show-more-spec,
+.show-more-skill {
+  --visible-rows: 10;
+  max-height: calc(
+    var(--visible-rows) * var(--pill-height) + (var(--visible-rows) - 1) *
+      var(--gap-sm) + 8px
+  );
+  overflow-y: auto;
+  padding-right: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+.show-more-spec::-webkit-scrollbar,
+.show-more-skill::-webkit-scrollbar {
+  width: 6px;
+}
+
+.show-more-spec::-webkit-scrollbar-thumb,
+.show-more-skill::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 3px;
+}
+
+.pillList {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--gap-sm);
+}

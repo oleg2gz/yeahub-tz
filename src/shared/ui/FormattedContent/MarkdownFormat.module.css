@@ -1,0 +1,39 @@
+.markdown {
+  /* This class acts as a scoping wrapper */
+  /* ниже правило-затычка для линтера ;) */
+  marker: none;
+}
+
+.markdown :global(h1),
+.markdown :global(h2),
+.markdown :global(h3),
+.markdown :global(h4) {
+  margin-top: 24px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.markdown :global(ul),
+.markdown :global(ol) {
+  padding-left: 24px;
+  margin-bottom: 16px;
+}
+
+.markdown :global(blockquote) {
+  border-left: 4px solid var(--border-color);
+  padding-left: 16px;
+  color: var(--text-muted);
+  margin: 16px 0;
+}
+
+/* Inline Code (e.g., <code>if</code>) */
+.markdown :global(:not(pre) > code) {
+  background: none !important;
+  background-color: #f1f5f9 !important;
+  color: #10b981 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  font-family: 'Fira Code', monospace !important;
+  font-size: 0.9em !important;
+  border: none !important;
+}

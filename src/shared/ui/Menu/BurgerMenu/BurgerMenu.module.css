@@ -1,0 +1,62 @@
+.mobileMenuBtn {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-main);
+  padding: 8px;
+  margin-right: -8px;
+}
+
+.mobileAuthMenu {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 200px;
+  background-color: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  padding: 8px;
+  margin-top: 8px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.2s ease-in-out;
+  z-index: 101;
+}
+
+.mobileAuthMenu.isOpen {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.mobileAuthMenu > button {
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text-main);
+  cursor: pointer;
+  text-align: left;
+}
+
+.mobileAuthMenu > button:hover {
+  background-color: var(--bg-page);
+}
+
+@media (max-width: 1150px) {
+  .mobileMenuBtn {
+    display: block;
+  }
+
+  .mobileAuthMenu {
+    display: flex;
+  }
+}

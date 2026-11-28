@@ -1,0 +1,53 @@
+.code-block-wrapper {
+  position: relative;
+  margin: 20px 0;
+  border-radius: 12px;
+  background-color: #1e293b;
+  overflow: hidden;
+}
+
+.code-block-wrapper pre {
+  margin: 0 !important;
+  /* 80px right padding keeps the text safely away from the button */
+  padding: 20px 80px 20px 20px !important;
+  background: transparent !important;
+  border: none !important;
+
+  /* NEW: Allow wrapping and breaking of long words */
+  white-space: pre-wrap !important;
+  overflow-wrap: break-word !important;
+  word-break: break-word !important;
+
+  min-height: 64px;
+  box-sizing: border-box;
+}
+
+.code-block-wrapper pre code {
+  background: transparent !important;
+  color: #e2e8f0 !important;
+  padding: 0 !important;
+  font-family: 'Fira Code', monospace !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  white-space: inherit !important;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e2e8f0;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.copy-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}

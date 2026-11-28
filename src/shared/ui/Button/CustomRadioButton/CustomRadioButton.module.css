@@ -1,0 +1,49 @@
+.radioLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-main);
+  cursor: pointer;
+  user-select: none;
+}
+
+.hiddenInput {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.customRadio {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  background: transparent;
+  transition: all 0.15s ease;
+  position: relative;
+}
+
+.hiddenInput:checked + .customRadio {
+  border-color: var(--brand-color);
+}
+
+.hiddenInput:focus-visible + .customRadio {
+  outline: 2px solid var(--brand-color);
+  outline-offset: 2px;
+}
+
+/* The inner dot of the radio button */
+.hiddenInput:checked + .customRadio::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brand-color);
+}

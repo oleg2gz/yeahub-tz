@@ -1,0 +1,31 @@
+.main {
+  flex: 1;
+  padding: 32px 24px;
+}
+
+.contentWrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+@media (max-width: 1150px) {
+  .contentWrapper {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  /* Hide the desktop sidebar on mobile */
+  .contentWrapper > aside {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding: 16px;
+  }
+}

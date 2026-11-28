@@ -1,0 +1,6 @@
+export {
+  MOCK_QUESTION,
+  MOCK_QUESTIONS,
+  MOCK_SKILLS,
+  MOCK_SPECS,
+} from './MOCK_DATA'

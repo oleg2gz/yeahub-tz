@@ -1,0 +1,44 @@
+.togglerBtn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: #fff;
+  cursor: pointer;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.toggleIcon {
+  color: #474747;
+  transition: color 0.15s ease;
+}
+
+.togglerBtn:hover,
+.togglerBtn:focus-visible {
+  border-color: #6a0bff;
+}
+.togglerBtn:hover .toggleIcon,
+.togglerBtn:focus-visible .toggleIcon {
+  color: #6a0bff;
+}
+
+@media (max-width: 1150px) {
+  .togglerBtn {
+    display: flex;
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 90;
+    border-radius: 50%;
+    width: 56px;
+    height: 56px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  }
+}
